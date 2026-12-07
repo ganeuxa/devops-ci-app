@@ -52,9 +52,9 @@ jobs:
   image:
     needs: test
     runs-on: ubuntu-latest
-    # INCIDENT 1: the token initially lacks permission to push packages.
     permissions:
       contents: read
+      packages: write
     steps:
       - name: Checkout
         uses: actions/checkout@v7
